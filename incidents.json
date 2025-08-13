@@ -1,0 +1,18 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database latency",
+    "priority": "P1",
+    "status": "Open",
+    "created_at": "2025-08-10T19:00:00",
+    "assigned_to": null
+  },
+  {
+    "id": "INC002",
+    "title": "API timeout",
+    "priority": "P3",
+    "status": "Open",
+    "created_at": "2025-08-10T19:01:00",
+    "assigned_to": null
+  }
+]
